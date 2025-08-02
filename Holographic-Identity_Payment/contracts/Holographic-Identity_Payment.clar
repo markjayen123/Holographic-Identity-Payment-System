@@ -596,9 +596,7 @@
     )
   )
 )
-
 ;; Admin functions
-
 (define-public (add-authorized-verifier (verifier principal))
   (begin
     (asserts! (is-eq tx-sender contract-owner) err-owner-only)
