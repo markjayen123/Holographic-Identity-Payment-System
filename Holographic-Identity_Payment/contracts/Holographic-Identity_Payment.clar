@@ -693,7 +693,6 @@
     (ok true)
   )
 )
-
 ;; Initialize contract
 (begin
   (map-set authorized-verifiers 
