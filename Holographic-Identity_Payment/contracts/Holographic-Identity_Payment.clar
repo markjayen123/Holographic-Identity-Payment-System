@@ -64,7 +64,6 @@
     total-received: uint
   }
 )
-
 ;; Hologram Verification Patterns
 (define-map verification-patterns
   { pattern-id: uint }
