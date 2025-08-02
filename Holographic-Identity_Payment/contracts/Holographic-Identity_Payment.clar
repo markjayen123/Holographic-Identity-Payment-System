@@ -251,9 +251,7 @@
     )
   )
 )
-
 ;; Public functions
-
 (define-public (register-holographic-identity 
   (hologram-hash (buff 32)) 
   (biometric-hash (buff 32)))
