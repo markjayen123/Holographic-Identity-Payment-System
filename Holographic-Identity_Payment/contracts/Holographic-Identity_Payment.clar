@@ -177,9 +177,7 @@
     }
   )
 )
-
 ;; Private functions
-
 (define-private (is-authorized (user principal))
   (or 
     (is-eq user contract-owner)
